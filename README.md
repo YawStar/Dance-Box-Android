@@ -33,11 +33,30 @@
 
 ## ထည့်သွင်းအသုံးပြုခြင်း (Installation)
 
-App ကို download လုပ်ရန် [GitHub Releases](https://github.com/YawStar/Dance-Box-Android/releases) (`https://github.com/YawStar/Dance-Box-Android/releases`) သို့ သွားရောက်ရယူနိုင်ပါသည်။
+App ကို download လုပ်ရန် [GitHub Releases](`https://github.com/YawStar/Dance-Box-Android/releases`) သို့ သွားရောက်ရယူနိုင်ပါသည်။
 
 - **စနစ်လိုအပ်ချက်-** Android 7.0 (API 24) နှင့်အထက် (Android TV အပါအဝင်) တွင် အသုံးပြုနိုင်ပါသည်။
 - **CPU Architectures နှင့် Release ဖိုင်များ-** ဖုန်း၏ CPU architecture အလိုက် APK များ (`arm64-v8a`၊ `armeabi-v7a`၊ `x86_64` — ဥပမာ `YawStar-Dance-Box-1.0.3-arm64-v8a.apk`၊ `YawStar-Dance-Box-1.0.3-armeabi-v7a.apk`၊ `YawStar-Dance-Box-1.0.3-x86_64.apk`) နှင့်အတူ checksum စစ်ဆေးရန် `SHA256SUMS` နှင့် update metadata အတွက် `dance-box-update.json` တို့ကို release assets ထဲတွင် ထည့်သွင်းပေးထားပါသည်။
 - **ဗားရှင်းအဟောင်းမှ ပြောင်းလဲခြင်း (Upgrading)-** Signing key မတူညီပါက (ဥပမာ- Throne 1.x မှ ပြောင်းလဲခြင်း သို့မဟုတ် signing key ပြောင်းလဲထားသော build အသစ်တင်ခြင်း) Android မှ signature conflict ပြနိုင်ပါသည်။ ထိုအခါ app အဟောင်းကို ဦးစွာ uninstall လုပ်ပြီးမှ အသစ်ကို install လုပ်ပါ။
+---
+
+## APK ဖိုင်ရွေးချယ် တပ်ဆင်ခြင်း (Choosing the Right APK)
+
+သင့် Android စက်၏ CPU architecture (ABI) နှင့် ကိုက်ညီသော APK ဖိုင်ကို ရွေးချယ် install လုပ်ပါ—
+
+- **`YawStar-Dance-Box-1.0.3-arm64-v8a.apk`:** ခေတ်မီ 64-bit Android ဖုန်း၊ tablet နှင့် Android TV အများစုအတွက် အသုံးပြုပါ။ ကိုယ့်စက်က 64-bit ဖြစ်ပါက ဤဖိုင်ကို ဦးစားပေး ရွေးချယ်ပါ။
+- **`YawStar-Dance-Box-1.0.3-armeabi-v7a.apk`:** 32-bit Android စက်ဟောင်းများ သို့မဟုတ် 32-bit OS/system သုံးထားသော စက်များအတွက် အသုံးပြုပါ။
+- **`YawStar-Dance-Box-1.0.3-x86_64.apk`:** 64-bit x86/x64 processor သုံး Android emulator များ သို့မဟုတ် PC/laptop ပေါ်ရှိ Android စနစ်များအတွက် အသုံးပြုပါ။
+
+**မှတ်ချက်:**
+- ဖိုင်အမည်များတွင် ဖုန်းမော်ဒယ်အမည်အစား CPU architecture (`arm64-v8a`၊ `armeabi-v7a`၊ `x86_64`) ကို ဖော်ပြထားပါသည်။
+- ဖိုင်ပျက်စီးမှု သို့မဟုတ် ပြောင်းလဲမှု ရှိမရှိ စစ်ဆေးလိုပါက `SHA256SUMS` ဖိုင်နှင့် တိုက်ဆိုင်စစ်ဆေးနိုင်ပါသည်။
+- Install လုပ်သည့်အခါ Android မှ ခွင့်ပြုချက်တောင်းပါက browser သို့မဟုတ် file manager အတွက် **Install unknown apps** ကို ဖွင့်ပေးပါ။
+
+<ElicitationsGroup message="စက်အမျိုးအစား သို့မဟုတ် install လုပ်ရာတွင် အခက်အခဲရှိပါက အောက်ပါအတိုင်း ရွေးချယ်မေးမြန်းနိုင်ပါသည်—">
+  <Elicitation label="CPU အမျိုးအစား စစ်နည်း" query="ကျွန်ုပ်၏ Android ဖုန်းသည် arm64-v8a လား armeabi-v7a လား မသေချာပါ။ မည်သို့ စစ်ဆေးရမည်နည်း။"/>
+  <Elicitation label="Install error တက်နေသည်" query="APK ကို install လုပ်ရာတွင် signature conflict သို့မဟုတ် install error တက်နေပါသည်။ မည်သို့ ဖြေရှင်းရမည်နည်း။"/>
+</ElicitationsGroup>
 
 ---
 
