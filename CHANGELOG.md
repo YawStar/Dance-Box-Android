@@ -1,4 +1,8 @@
 
+#### 1.0.4
+- Update Official Telegram Page
+- Fix Slow network connection
+
 #### 1.0.3
 - Added Wrap Feature
 - Update Telegram Channel link
