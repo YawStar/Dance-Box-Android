@@ -80,15 +80,10 @@ build/download လုပ်သည်။
 
 ## ၄။ မူရင်း project နှင့် license
 
-ဤ repository သည် [throneproj/ThroneForAndroid](https://github.com/throneproj/ThroneForAndroid)
-ကို အခြေခံထားသော **community customization** ဖြစ်သည်။
-
-- မူရင်း Throne/sing-box project **မဟုတ်ပါ**
+- မူရင်း sing-box project **မဟုတ်ပါ**
 - ၎င်းတို့၏ တရားဝင် release သို့မဟုတ် ထောက်ခံမှုလည်း **မဟုတ်ပါ**
 - App source, attribution နှင့် GPL-3.0 license ကို ဆက်လက်ထည့်သွင်းထားသည်
 
-ပြင်ဆင်ချက်များနှင့် license ဆိုင်ရာ အသေးစိတ်ကို
-[YAWSTAR_MODIFICATIONS.md](YAWSTAR_MODIFICATIONS.md) တွင် ဖတ်ပါ။
 
 ---
 
